@@ -1,0 +1,28 @@
+{
+    "temperature_rules": {
+        "cold": {
+            "temp_max": 10,
+            "items": ["Heavy Winter Jacket", "Thermal Innerwear", "Beanie & Gloves"]
+        },
+        "moderate": {
+            "temp_min": 11,
+            "temp_max": 22,
+            "items": ["Light Jacket or Hoodie", "Long Pants"]
+        },
+        "hot": {
+            "temp_min": 23,
+            "items": ["T-Shirts", "Shorts", "Sunglasses", "Sunscreen"]
+        }
+    },
+    "condition_rules": {
+        "Rain": ["Umbrella", "Waterproof Jacket"],
+        "Snow": ["Snow Boots", "Thermal Socks"],
+        "Clear": ["Sunglasses"]
+    },
+    "universal_essentials": [
+        "Phone Charger",
+        "Toothbrush & Toothpaste",
+        "Passport / ID",
+        "Camera"
+    ]
+}
